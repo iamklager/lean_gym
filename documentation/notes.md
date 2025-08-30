@@ -1,0 +1,1 @@
+- Date and Time are separated in the workout_history table for selfish backwardscompability reasons. Realistically, the exact time of an exercise is not important. But I now include it, since somebody might want it. Same goes for the weight_history table. In return, ExerciseNumber now became obsolete. But I still store it because of my selfishsness.

@@ -23,14 +23,14 @@ source.include_exts = py,png,jpg,kv,atlas,db
 
 # (list) List of directory to exclude (let empty to not exclude anything)
 #source.exclude_dirs = tests, bin, venv
-source.exclude_dirs = .venv, bin, .github, documentation, database_prep
+source.exclude_dirs = .venv, bin, .github, documentation, .ropeproject, __pycache__, database_prep
 
 # (list) List of exclusions using pattern matching
 # Do not prefix with './'
 #source.exclude_patterns = license,images/*/*.jpg
 
 # (str) Application versioning (method 1)
-version = 0.1
+version = 0.2
 
 # (str) Application versioning (method 2)
 # version.regex = __version__ = ['"](.*)['"]

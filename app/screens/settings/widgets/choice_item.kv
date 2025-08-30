@@ -1,0 +1,24 @@
+<ChoiceItem>:
+    orientation: 'horizontal'
+    spacing: '12dp'
+    size_hint_y: None
+    height: dp(48)
+
+    MDCheckbox:
+        group: root.group
+        id: checkbox
+        size_hint: None, None
+        size: dp(24), dp(24)
+        pos_hint: {"center_y": 0.5}
+        on_active: root.on_checked(self, self.active)
+
+    MDLabel:
+        text: root.text
+        size_hint_y: None
+        height: dp(48)
+        valign: "middle"
+        halign: "left"
+        text_size: self.size
+        pos_hint: {"center_y": 0.5}
+        on_touch_down:
+            if self.collide_point(*args[1].pos): root.ids.checkbox.active = True

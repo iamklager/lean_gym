@@ -1,0 +1,29 @@
+#:import MDSlideTransition kivymd.uix.transition.MDSlideTransition
+
+<ScrMngr>:
+    orientation: "vertical"
+    md_bg_color: self.theme_cls.secondaryContainerColor
+    # md_bg_color: self.theme_cls.backgroundColor
+
+    #MDTopAppBar:
+    #    type: "small"
+    #    MDTopAppBarTitle:
+    #        text: "LeanGym"
+    #        halign: "center"
+
+    MDScreenManager:
+        id: screen_manager
+        transition: MDSlideTransition(duration=0)
+
+    MDNavigationBar:
+        id: nav_bar
+        on_switch_tabs: root.on_switch_tabs(*args)
+        NavItem:
+            id: nav_workout
+            icon: "dumbbell"
+            text: "Workout"
+            active: True
+        NavItem:
+            id: nav_settings
+            icon: "cog"
+            text: "Settings"

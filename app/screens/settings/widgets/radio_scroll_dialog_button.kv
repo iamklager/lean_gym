@@ -1,0 +1,22 @@
+<RadioScrollDialogButton>:
+    orientation: "horizontal"
+    size_hint_y: None
+    height: "36dp"
+
+    MDLabel:
+        id: settings_label
+        pos_hint: {"center_y": .5}
+        size_hint_x: None
+        width: "120dp"
+        halign: "left"
+    
+    MDFloatLayout:
+        size_hint_x: None
+        width: root.width - root.ids.settings_label.width
+        MDButton:
+            id: selection_button
+            style: "text"
+            pos_hint: {"center_x": .5, "center_y": .5}
+            on_press: root.show_dialog()
+            MDButtonText:
+                id: selection_button_text

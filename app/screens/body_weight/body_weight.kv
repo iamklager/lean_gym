@@ -1,0 +1,43 @@
+<ScrBodyWeight>:
+    MDBoxLayout:
+        id: layout
+        padding: ["16dp", "16dp", "16dp", "16dp"]
+        spacing: "8dp"
+        orientation: "vertical"
+
+        MDTabsPrimary:
+            id: tabs
+            size_hint_y: 1
+            MDDivider:
+            BodyWeightTabItem:
+                tab_icon: "table"
+                tab_name: "Table"
+            BodyWeightTabItem:
+                tab_icon: "chart-line"
+                tab_name: "Chart"
+            MDTabsCarousel:
+                id: tab_contents
+                scroll_timeout: 0
+                BodyWeightHistoryTable:
+                    id: history_table 
+                BodyWeightHistoryChart:
+                    id: history_chart
+
+        MDBoxLayout:
+            md_bg_color: app.theme_cls.secondaryContainerColor
+            spacing: "16dp"
+            orientation: "horizontal"
+            size_hint_y: None
+            height: self.minimum_height
+            MDTextField:
+                id: body_weight_text
+                mode: "outlined"
+                multiline: False
+                MDTextFieldLeadingIcon:
+                    icon: "pencil"
+                MDTextFieldHintText:
+                    text: "kg"
+            MDFabButton:
+                icon: "plus-thick"
+                style: "standard"
+                on_press: root.update_body_weight()

@@ -1,0 +1,20 @@
+<DarkMode>:
+    orientation: "horizontal"
+    size_hint_y: None
+    height: "36dp"
+
+    MDLabel:
+        id: label_alarm
+        pos_hint: {"center_y": .5}
+        size_hint_x: None
+        width: "120dp"
+        text: "Dark Mode:"
+        halign: "left"
+        
+    MDFloatLayout:
+        size_hint_x: None
+        width: root.width - root.ids.label_alarm.width
+        MDSwitch:
+            id: switch
+            pos_hint: {"center_x": .5, "center_y": .5}
+            on_active: root.confirm_selection()

@@ -1,0 +1,26 @@
+<ScrEditWorkout>:
+    MDStackLayout:
+        id: layout
+        padding: ["16dp", "16dp", "16dp", "0dp"]
+        spacing: "8dp"
+
+        MDTextField:
+            id: workout_name
+            mode: "outlined"
+            text_validate: True
+            multiline: False
+            on_focus: if not self.focus: root.update_workout_name()
+            MDTextFieldLeadingIcon:
+                icon: "pencil"
+            MDTextFieldHintText:
+                text: "Workout Name"
+
+        MDScrollView:
+            bar_width: 0
+            size_hint_y: None
+            height: min(root.ids.list_container.height, root.ids.layout.height - root.ids.workout_name.height - dp(16) - dp(8))
+            MDList:
+                id: list_container
+                spacing: "2dp"
+                size_hint_y: None
+                height: self.minimum_height
