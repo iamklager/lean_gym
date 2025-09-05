@@ -47,7 +47,7 @@ class FileHandler():
                 with open(f"{path}/{file_name}", 'w') as f:
                     json.dump(user_data, f, indent=2)
                 app.message_handler.show_message(
-                    message="Data imported!",
+                    message="Data exported!",
                     type="Success"
                 )
         elif self.mode == "import":

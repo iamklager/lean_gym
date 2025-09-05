@@ -215,7 +215,7 @@
                     "EZ-Barbell": ["2 Hands"],
                     "Dumbbell": ["2 Hands", "1 Hand"],
                     "Cable": ["2 Hands", "1 Hand"],
-                    "Smith": ["2 Hands"]
+                    "Smith": ["2 Hands", "1 Hand"]
                 }
             },
             "Seated": {
@@ -224,7 +224,8 @@
                     "EZ-Barbell": ["2 Hands"],
                     "Dumbbell": ["2 Hands", "1 Hand"],
                     "Cable": ["2 Hands", "1 Hand"],
-                    "Smith": ["2 Hands"]
+                    "Smith": ["2 Hands", "1 Hand"],
+                    "Machine": ["2 Hands", "1 Hand"]
                 }
             }
         }

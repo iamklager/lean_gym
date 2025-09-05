@@ -31,7 +31,7 @@ class ScrBodyWeight(MDScreen):
             self.ids.history_table.ids.list_container.add_widget(BodyWeightTableItem(
                 body_weight=str(record["BodyWeight"]),
                 date=record["Date"],
-                time=record["Time"]
+                time='' if record["Time"] is None else record["Time"]
             ))
             if record["Date"] == app.data_handler.today:
                 app.data_handler.body_weight["current_body_weight"] = record

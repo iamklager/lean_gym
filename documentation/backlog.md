@@ -6,6 +6,13 @@ Refactoring
 Behavior
 - Add behavior to ExerciseListItems to only show the texts with values (e.g., only MDListItemHeadlineText).
 - Either fix using the back button to go back from settings or remove all things related to it.
+- Enable app running in the backround (foregroundservice?).
+- Make keyboard not overlap the app but rather move it away.
+- Close all existing popup messages if a new one is displayed.
+- Chose last selection in PauseSound and ThemePalettePrimary if none is selected.
+- Round intensity and volume if the are integers.
+- Fix data import not resetting screens correctly.
+- Unhighlight list items after touching them.
 
 Content
 - Add charts.

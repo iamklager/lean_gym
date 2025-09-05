@@ -75,12 +75,12 @@ class CurrentExerciseTabManager(MDTabsPrimary):
             last_date = exercise_history[-1]["Date"]
             for set in exercise_history:
                 if set["Date"] != last_date:
-                    break
+                    continue
                 self.ids.table_last.record_set(
                     intensity=str(set["Intensity"]),
                     volume=str(set["Volume"]),
                     date=set["Date"],
-                    time=set["Time"]
+                    time='' if set["Time"] is None else set["Time"]
                 )
                 app.data_handler.current_exercise["last_sets"].append(set)
         current_sets = app.data_handler.current_exercise["current_sets"]

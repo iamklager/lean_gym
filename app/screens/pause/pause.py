@@ -28,7 +28,10 @@ class ScrPause(MDScreen):
         Clock.unschedule(self.update_timer)
 
     def finished_pause(self) -> None:
-        # Implement sound playing logic here
+        app = MDApp.get_running_app()
+        assert app is not None
+        app.sound_handler.vibrate()
+        app.sound_handler.play()
         self.go_back_to_exercise()
 
     def start_timer(self, app) -> None:

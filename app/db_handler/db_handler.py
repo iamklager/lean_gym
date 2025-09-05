@@ -79,11 +79,14 @@ class DBHandler():
             """)
             cursor.execute("""
                 CREATE TABLE IF NOT EXISTS weight_history (
-                    Date TEXT NOT NULL,
-                    Time TEXT,
-                    BodyWeight REAL,
-                    PRIMARY KEY (Date, Time)
+                    [Date] TEXT NOT NULL,
+                    [Time] TEXT NOT NULL,
+                    BodyWeight REAL NOT NULL
                 );
+            """)
+            cursor.execute("""
+                CREATE UNIQUE INDEX idx_weight_history
+                ON weight_history ([Date], [Time]);
             """)
             cursor.execute("""
                 CREATE TABLE IF NOT EXISTS settings (
@@ -368,9 +371,9 @@ class DBHandler():
             cursor = conn.cursor()
             cursor.execute(
                 """
-                INSERT INTO weight_history (Date, Time, BodyWeight)
-                Values (?, ?, ?)
-                ON CONFLICT (Date, Time)
+                INSERT INTO weight_history ([Date], [Time], BodyWeight)
+                VALUES (?, ?, ?)
+                ON CONFLICT([Date], [Time])
                 DO UPDATE SET BodyWeight = excluded.BodyWeight;
                 """,
                 (date, time, body_weight)

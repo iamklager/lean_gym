@@ -29,7 +29,7 @@ class ScrSettings(MDScreen):
     def init_ui_values(self, app) -> None:
         self.ids.pause_time.update_values(app=app)
         self.ids.pause_vibration.update_values(app=app)
-        self.ids.pause_sound.choices = PAUSE_SOUND_OPTIONS
+        self.ids.pause_sound.choices = PAUSE_SOUND_OPTIONS.keys()
         self.ids.pause_sound.update_values(app=app)
         self.ids.dark_mode.update_values(app=app)
         self.ids.primary_palette.choices = PALETTE_PRIMARY_OPTIONS

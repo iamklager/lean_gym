@@ -7,6 +7,7 @@ from .data_handler import DataHandler
 from .message_handler import MessageHandler
 from .permission_handler import PermissionHandler
 from .file_handler import FileHandler
+from .sound_handler import SoundHandler
 from .scr_mngr import ScrMngr
 from .screens import *
 
@@ -31,6 +32,10 @@ class MainApp(MDApp):
         self.message_handler = MessageHandler()
         self.permission_handler = PermissionHandler()
         self.file_handler = FileHandler()
+        self.sound_handler = SoundHandler(
+            sound=self.data_handler.settings["PauseSound"],
+            vibrate_on=self.data_handler.settings["PauseVibration"]
+        )
 
     def build(self):
         sm = ScrMngr()

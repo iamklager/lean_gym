@@ -27,6 +27,7 @@ class RadioScrollDialogButton(MDBoxLayout):
         super().__init__(*args, **kwargs)
         self.selected = None
         self.items = {}
+        self.dialog_is_open = False
 
     def update_values(self, app) -> None:
         self.ids.settings_label.text = self.label_text
@@ -84,12 +85,19 @@ class RadioScrollDialogButton(MDBoxLayout):
 
     def show_dialog(self):
         self.dialog.open()
+        self.dialog_is_open = True
 
     def on_choice_selected(self, selected) -> None:
         self.selected = selected
+        app = MDApp.get_running_app()
+        assert app is not None
         if self.setting == "ThemePalettePrimary":
-            app = MDApp.get_running_app()
             app.theme_cls.primary_palette = self.selected
+        elif self.setting == "PauseSound":
+            app.sound_handler.load_sound(self.selected)
+            if self.dialog_is_open:
+                app.sound_handler.play()
+
 
     def confirm_selection(self, *args) -> None:
         app = MDApp.get_running_app()
@@ -99,6 +107,7 @@ class RadioScrollDialogButton(MDBoxLayout):
             app.data_handler.settings[self.setting] = self.selected
             app.db_handler.update_setting(self.setting, self.selected)
         self.dialog.dismiss()
+        self.dialog_is_open = False
 
     def cancel_selection(self, *args) -> None:
         app = MDApp.get_running_app()
@@ -107,8 +116,11 @@ class RadioScrollDialogButton(MDBoxLayout):
             self.selected = app.data_handler.settings[self.setting]
             if self.setting == "ThemePalettePrimary":
                 app.theme_cls.primary_palette = self.selected
-                self.select_item(self.selected)
+            elif self.setting == "PauseSound":
+                app.sound_handler.load_sound(self.selected)
+            self.select_item(self.selected)
         self.dialog.dismiss()
+        self.dialog_is_open = False
 
     def select_item(self, item) -> None:
         self.items[item].ids.checkbox.active = True
