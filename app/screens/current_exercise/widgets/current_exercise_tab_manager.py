@@ -46,8 +46,8 @@ class CurrentExerciseTabManager(MDTabsPrimary):
             app.message_handler.show_message(message="Volume must be a positive number!", type="Error")
             return
         self.ids.table_current.record_set(
-            intensity=str(intensity),
-            volume=str(volume),
+            intensity=str(int(intensity)) if float(intensity).is_integer() else intensity,
+            volume=str(int(volume)) if float(volume).is_integer() else volume,
             date=date,
             time=time
         )
@@ -60,6 +60,10 @@ class CurrentExerciseTabManager(MDTabsPrimary):
             volume=volume,
             date=date,
             time=time
+        )
+        app.db_handler.update_last_session(
+            workout=app.data_handler.workout["current_workout"],
+            date=date
         )
         app.message_handler.show_message(message="Added set!", type="Success")
         app.data_handler.pause["start_pause"] = True
@@ -77,8 +81,8 @@ class CurrentExerciseTabManager(MDTabsPrimary):
                 if set["Date"] != last_date:
                     continue
                 self.ids.table_last.record_set(
-                    intensity=str(set["Intensity"]),
-                    volume=str(set["Volume"]),
+                    intensity=str(int(set["Intensity"]) if set["Intensity"].is_integer() else set["Intensity"]),
+                    volume=str(int(set["Volume"]) if set["Volume"].is_integer() else set["Volume"]),
                     date=set["Date"],
                     time='' if set["Time"] is None else set["Time"]
                 )
@@ -86,8 +90,8 @@ class CurrentExerciseTabManager(MDTabsPrimary):
         current_sets = app.data_handler.current_exercise["current_sets"]
         for set in current_sets:
             self.ids.table_current.record_set(
-                intensity=str(set["Intensity"]),
-                volume=str(set["Volume"]),
+                intensity=str(int(set["Intensity"]) if set["Intensity"].is_integer() else set["Intensity"]),
+                volume=str(int(set["Volume"]) if set["Volume"].is_integer() else set["Volume"]),
                 date=set["Date"],
                 time=set["Time"]
             )

@@ -56,6 +56,7 @@ class FileHandler():
                     user_data = json.load(f)
                 app.db_handler.import_user_data(data=user_data)
                 app.data_handler.clear_workouts()
+                app.data_handler.workouts["all_workouts"] = app.db_handler.query_all_workouts()
                 app.root.ids.screen_manager.get_screen("workouts").init_ui_values(app=app)
                 app.data_handler.clear_add_exercise()
                 app.root.ids.screen_manager.get_screen("addexercise").init_ui_values(app=app)

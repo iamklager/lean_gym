@@ -553,3 +553,15 @@ class DBHandler():
             except Exception as e:
                 conn.execute("ROLLBACK")
                 raise e
+
+    def update_last_session(self, workout: str, date: str) -> None:
+        with self._connect() as conn:
+            cursor = conn.cursor()
+            cursor.execute(
+                """
+                UPDATE workouts
+                SET LastSession = ?
+                WHERE workout = ?
+                """,
+                (date, workout)
+            )

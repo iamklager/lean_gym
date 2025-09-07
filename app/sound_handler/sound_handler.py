@@ -30,17 +30,36 @@ class SoundHandler():
             return
         elif platform == "android":
             print(f"Vibrating {platform}")
-            from jnius import autoclass, cast
 
-            PythonActivity = autoclass('org.kivy.android.PythonActivity')
-            activity = PythonActivity.mActivity
-            Context = autoclass('android.content.Context')
+            #print(f"Vibrator exists: {vibrator is not None}")
+            from plyer import vibrator
+            #print(f"Has Vibrator: {vibrator.hasVibrator()}")
+            vibrator.vibrate(time=1)
+            #print("vibrate done")
 
-            vibrator_service = activity.getSystemService(Context.VIBRATOR_SERVICE)
-            vibrator = cast("android.os.Vibrator", vibrator_service)
-
-            vibration_effect = autoclass("android.os.VibrationEffect")
-
-            # first argument of createOneShot is the time in ms
-            # second argument is the amplitude (range from 1 to 255), -1 is device standard amplitude
-            vibrator.vibrate(vibration_effect.createOneShot(duration_ms, 255))
+            #from jnius import autoclass
+            ## Load the required classes
+            #PythonActivity = autoclass('org.kivy.android.PythonActivity')
+            #Context = autoclass('android.content.Context')
+            #Vibrator = autoclass('android.os.Vibrator')
+            #VibrationEffect = autoclass('android.os.VibrationEffect')
+            #BuildVersion = autoclass('android.os.Build$VERSION')  # Corrected way to access Build.VERSION
+            ## Get the vibrator system service
+            #activity = PythonActivity.mActivity
+            #vibrator = activity.getSystemService(Context.VIBRATOR_SERVICE)
+            ## Check if vibrator is available
+            #print("Vibrator exists:", vibrator is not None)
+            #print("Vibrator is an instance of Vibrator:", isinstance(vibrator, Vibrator))
+            ## Access the SDK version from Build$VERSION
+            #try:
+            #    sdk_int = BuildVersion.SDK_INT  # Access SDK_INT from Build$VERSION (correct)
+            #    print(f"SDK Version: {sdk_int}")
+            #    # Trigger vibration based on the SDK version
+            #    if sdk_int >= 26:
+                #        effect = VibrationEffect.createOneShot(500, VibrationEffect.DEFAULT_AMPLITUDE)
+                #        vibrator.vibrate(effect)
+            #    else:
+                #        vibrator.vibrate(500)
+                #    print("Vibration triggered.")
+                #except Exception as e:
+                    #    print("Vibration failed:", e)

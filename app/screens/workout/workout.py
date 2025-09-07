@@ -17,6 +17,8 @@ class ScrWorkout(MDScreen):
         app = MDApp.get_running_app()
         assert app is not None
         app.data_handler.clear_workout()
+        app.data_handler.workouts["all_workouts"] = app.db_handler.query_all_workouts()
+        app.root.ids.screen_manager.get_screen("workouts").init_ui_values(app)
         go_to = app.data_handler.screen_manager["previous_screen_que"].pop()
         app.root.ids.screen_manager.current = go_to
 
