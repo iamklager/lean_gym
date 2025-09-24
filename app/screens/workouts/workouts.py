@@ -68,7 +68,7 @@ class ScrWorkouts(MDScreen):
 
     def delete_workout(self, workout: str) -> None:
         self.ids.list_container.remove_widget(self.items[workout])
-        self.items = [item for item in self.items if item != self.items[workout]]
+        del self.items[workout]
         app = MDApp.get_running_app()
         assert app is not None
         app.data_handler.delete_workout(workout)

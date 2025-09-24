@@ -385,12 +385,23 @@ class DBHandler():
             cursor = conn.cursor()
             cursor.execute(
                 """
+                WITH last_n AS (
+                    SELECT DISTINCT Date
+                    FROM weight_history
+                    ORDER BY Date DESC
+                    LIMIT ?
+                )
                 SELECT *
                 FROM weight_history
-                WHERE Date >= date('now', ?)
+                WHERE Date >= (
+                    SELECT Date
+                    FROM last_n
+                    ORDER BY Date ASC
+                    LIMIT 1
+                )
                 ORDER BY Date, Time ASC;
                 """,
-                (f"-{n} days", )
+                (n, )
             )
             rows = cursor.fetchall()
             res = [dict(row) for row in rows]
@@ -451,6 +462,17 @@ class DBHandler():
             cursor = conn.cursor()
             cursor.execute(
                 """
+                WITH last_n AS (
+                    SELECT DISTINCT Date
+                    FROM workout_history
+                    WHERE Exercise = ?
+                        AND Spec1 = ?
+                        AND Spec2 = ?
+                        AND Spec3 = ?
+                        AND Spec4 = ?
+                    ORDER BY Date DESC
+                    LIMIT ?
+                )
                 SELECT
                     Date,
                     Time,
@@ -462,13 +484,13 @@ class DBHandler():
                     Intensity,
                     Volume
                 FROM workout_history
-                WHERE Date IN (
-                    SELECT DISTINCT Date
-                    FROM workout_history
-                    WHERE Date < ?
-                    ORDER BY Date DESC
-                    LIMIT ?
+                WHERE Date >= (
+                    SELECT Date
+                    FROM last_n
+                    ORDER BY Date ASC
+                    LIMIT 1
                 )
+                    AND Date < ?
                     AND Exercise = ?
                     AND Spec1 = ?
                     AND Spec2 = ?
@@ -477,7 +499,8 @@ class DBHandler():
                 ORDER BY Date ASC;
                 """,
                 (
-                    date, n, exercise["Exercise"], exercise["Spec1"],
+                    exercise["Exercise"], exercise["Spec1"], exercise["Spec2"], exercise["Spec3"],
+                    exercise["Spec4"], n, date, exercise["Exercise"], exercise["Spec1"],
                     exercise["Spec2"], exercise["Spec3"], exercise["Spec4"]
                 )
             )

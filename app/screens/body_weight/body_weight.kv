@@ -19,7 +19,7 @@
                 id: tab_contents
                 scroll_timeout: 0
                 BodyWeightHistoryTable:
-                    id: history_table 
+                    id: history_table
                 BodyWeightHistoryChart:
                     id: history_chart
 
@@ -40,4 +40,4 @@
             MDFabButton:
                 icon: "plus-thick"
                 style: "standard"
-                on_press: root.update_body_weight()
+                on_release: root.update_body_weight()

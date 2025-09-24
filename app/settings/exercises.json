@@ -276,6 +276,32 @@
             }
         }
     },
+    "Front Raise": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Standing": {
+                "": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Cable": ["2 Hands", "1 Hand"],
+                    "Plate": ["2 Hands"]
+                }
+            },
+            "Seated": {
+                "": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Cable": ["2 Hands", "1 Hand"],
+                    "Plate": ["2 Hands"]
+                }
+            }
+        }
+    },
 
     "Pull-Up": {
         "Units": {

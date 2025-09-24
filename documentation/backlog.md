@@ -18,3 +18,4 @@ Content
 - Repeat sound and vibration at the end of the pause time until the user stops it before going back to the current exercise screen.
 - Add language setting (only if there comes a day where anybody really uses this app).
 - Change exercise selection to follow the tree-structure in the json-file (I.e., first you select the exercise, then specification 1, then specification 2, and so on.).
+- Enable editing of tracked content.
