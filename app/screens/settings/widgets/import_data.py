@@ -13,7 +13,6 @@ class ImportData(MDBoxLayout):
         app = MDApp.get_running_app()
         assert app is not None
         app.permission_handler.require_read_storage()
-        print(app.permission_handler.check_read_storage())
         if not app.permission_handler.check_read_storage():
             return
         app.file_handler.file_manager_open(mode="import")
