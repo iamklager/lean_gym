@@ -10,9 +10,11 @@ Behavior
 - Close all existing popup messages if a new one is displayed.
 - Chose last selection in PauseSound and ThemePalettePrimary if none is selected.
 - Unhighlight list items after touching them.
+- Check what happens when trying to use a file as the export path.
 
 Content
-- Add charts.
+- Add exercise history chart.
+- Fix chart x-axis.
 - Add weight unit setting.
 - Color pop-up messages.
 - Repeat sound and vibration at the end of the pause time until the user stops it before going back to the current exercise screen.

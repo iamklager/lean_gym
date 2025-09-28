@@ -96,6 +96,7 @@ class FileHandler:
                 app.root.ids.screen_manager.get_screen("addexercise").init_ui_values(app=app)
                 app.data_handler.clear_body_weight()
                 app.root.ids.screen_manager.get_screen("bodyweight").init_ui_values(app=app)
+                app.root.ids.screen_manager.get_screen("bodyweight").ids.history_chart.render_graph(app)
                 app.data_handler.screen_manager["previous_screen_que"] = []
                 app.data_handler.screen_manager["current_workout_tab_screen"] = "workouts"
                 app.message_handler.show_message("Data imported!", type="Success")

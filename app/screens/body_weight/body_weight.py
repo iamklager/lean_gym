@@ -27,6 +27,7 @@ class ScrBodyWeight(MDScreen):
         self.ids.tabs.switch_tab(text=app.data_handler.body_weight["selected_tab"])
         weight_history = app.db_handler.query_body_weight_history(N_LAST_DATES)
         app.data_handler.body_weight["history"] = weight_history
+        self.ids.history_table.ids.list_container.clear_widgets()
         for record in weight_history:
             self.ids.history_table.ids.list_container.add_widget(BodyWeightTableItem(
                 body_weight=str(record["BodyWeight"]),
