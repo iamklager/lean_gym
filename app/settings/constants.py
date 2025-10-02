@@ -2,7 +2,12 @@
 DB_PATH = "user.db"
 
 # Chart stuff
-N_LAST_DATES = 5
+N_LAST_DATES = 5 # Remove this
+N_X_AXIS_LABELS = 5
+N_Y_AXIS_LABELS = 5
+X_AXIS_DATE_FORMAT = "%b %d"
+X_AXIS_SPACING = 1 # In days
+Y_AXIS_SPACING = 5 # In kg
 
 # Settings stuff
 DEFAULT_THEME_STYLE = "Light"

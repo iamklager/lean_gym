@@ -13,6 +13,7 @@ class ScrCurrentExercise(MDScreen):
         assert app is not None
         go_to = app.data_handler.screen_manager["previous_screen_que"].pop()
         app.root.ids.screen_manager.current = go_to
+        self.ids.tab_manager.ids.tab_contents.index = 0
 
     def on_enter(self, *args):
         app = MDApp.get_running_app()
@@ -25,3 +26,5 @@ class ScrCurrentExercise(MDScreen):
         unit_intensity = app.data_handler.current_exercise["UnitIntensity"]
         unit_volume = app.data_handler.current_exercise["UnitVolume"]
         self.ids.tab_manager.set_units(unit_intensity=unit_intensity, unit_volume=unit_volume)
+        self.ids.tab_manager.ids.tab_contents.index = 0 # This is redundant I think but just to be safe.
+        self.ids.tab_manager.ids.history_chart.render_graph(app)

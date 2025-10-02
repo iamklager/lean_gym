@@ -55,6 +55,7 @@ class MainApp(MDApp):
         self.root.ids.screen_manager.get_screen("addexercise").init_ui_values(app=self)
         self.root.ids.screen_manager.get_screen("bodyweight").init_ui_values(app=self)
         self.root.ids.screen_manager.get_screen("settings").init_ui_values(app=self)
+        self.file_handler.create_manager()
 
     def hook_keyboard(self, window, key, *largs) -> bool:
         # ESCAPE/BACK key logic

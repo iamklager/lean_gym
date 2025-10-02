@@ -65,6 +65,7 @@ class CurrentExerciseTabManager(MDTabsPrimary):
             workout=app.data_handler.workout["current_workout"],
             date=date
         )
+        self.ids.history_chart.render_graph(app)
         app.message_handler.show_message(message="Added set!", type="Success")
         app.data_handler.pause["start_pause"] = True
         if app.data_handler.settings["PauseTime"] > 0:

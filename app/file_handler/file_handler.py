@@ -14,11 +14,12 @@ class FileHandler:
         self.data = None
         self.manager_open = False
         self.mode = None
+
+    def create_manager(self) -> None:
         self.file_manager = MDFileManager(
             exit_manager=self.exit_manager,
             select_path=self.select_path,
-            preview=False,
-            selector="file"
+            preview=False
         )
         self.file_manager.ext = [".json", ".JSON"]
 
@@ -52,6 +53,10 @@ class FileHandler:
 
     def file_manager_open(self, mode: str):
         self.mode = mode
+        if self.mode == "import":
+            self.file_manager.selector = "file"
+        elif self.mode == "export":
+            self.file_manager.selector = "folder"
 
         # Android permission handling
         if platform == "android":

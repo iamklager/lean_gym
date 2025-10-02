@@ -61,6 +61,7 @@ class ScrBodyWeight(MDScreen):
                 "Time": time,
                 "BodyWeight": new_weight
             }
+            self.ids.history_chart.render_graph(app)
             app.message_handler.show_message(message="Tracked Body Weight!", type="Success")
 
     def validate_body_weight(self, body_weight: str) -> bool:
