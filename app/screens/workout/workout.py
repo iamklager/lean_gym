@@ -50,6 +50,10 @@ class ScrWorkout(MDScreen):
         )
 
     def add_body_weight(self, app) -> None:
+        # Not elegant to render the bodyweight chart each time one goes to bodyweight, but this was
+        # the "only" way I could get the x-axis to be formatted correctly, wihtout spending much
+        # more time on a negligible performance increase.
+        app.root.ids.screen_manager.get_screen("bodyweight").ids.history_chart.render_graph(app)
         app.data_handler.screen_manager["previous_screen_que"].append(self.name)
         app.root.ids.screen_manager.current = "bodyweight"
 

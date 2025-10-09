@@ -12,7 +12,6 @@ Behavior
 - Unhighlight list items after touching them.
 
 Content
-- Fix chart x-axis labels.
 - Add weight unit setting.
 - Color pop-up messages.
 - Repeat sound and vibration at the end of the pause time until the user stops it before going back to the current exercise screen.
