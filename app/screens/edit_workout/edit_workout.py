@@ -27,6 +27,7 @@ class ScrEditWorkout(MDScreen):
         return super().on_enter(*args)
 
     def init_ui_values(self, workout: str="", exercises: list=[]) -> None:
+        self.items = []
         self.ids.list_container.clear_widgets()
         self.ids.workout_name.text = workout
         for exercise in exercises:
@@ -84,7 +85,9 @@ class ScrEditWorkout(MDScreen):
 
     def add_or_replace_exercise(self, app, exercise: dict) -> None:
         for item in self.items:
-            if exercise == item.exercise:
+            exercise_copy = item.exercise.copy()
+            del exercise_copy["ExerciseID"]
+            if exercise_copy == exercise:
                 app.message_handler.show_message(message="Exercise Already In Workout", type="Error")
                 return
         if app.data_handler.edit_workout["exercise_to_replace"] is None:
@@ -102,9 +105,17 @@ class ScrEditWorkout(MDScreen):
         )
         self.ids.list_container.add_widget(item)
         self.ids.list_container.add_widget(last_widget)
+        workout_contents = app.data_handler.edit_workout["workout_contents"]
+        exercise["ExerciseID"] = len(workout_contents)
+        workout_contents.append(exercise)
+        app.data_handler.edit_workout["workout_contents"] = workout_contents
         workout_to_edit = app.data_handler.edit_workout["workout_to_edit"]
         if workout_to_edit is not None:
             app.db_handler.add_exercise_to_workout(workout_to_edit, exercise)
+        self.init_ui_values(
+            workout=workout_to_edit,
+            exercises=workout_contents
+        )
         app.message_handler.show_message(message="Added Exercise", type="Success")
 
     def replace_exercise(self, app, exercise: dict) -> None:
@@ -113,27 +124,37 @@ class ScrEditWorkout(MDScreen):
         for i in range(len(workout_contents)):
             if workout_contents[i] == old_exercise:
                 exercise["ExerciseID"] = old_exercise["ExerciseID"]
-                app.data_handler.edit_workout["workout_contents"][i] = exercise
                 workout_contents[i] = exercise
                 break
+        app.data_handler.edit_workout["workout_contents"] = workout_contents
         workout_to_edit = app.data_handler.edit_workout["workout_to_edit"]
+        if workout_to_edit is not None:
+            app.db_handler.replace_exercise_in_workout(workout_to_edit, old_exercise, exercise)
         self.init_ui_values(
             workout=workout_to_edit,
             exercises=workout_contents
         )
-        if workout_to_edit is not None:
-            app.db_handler.replace_exercise_in_workout(workout_to_edit, old_exercise, exercise)
         app.message_handler.show_message(message="Replaced Exercise", type="Success")
 
     def delete_exercise(self, exercise: dict) -> None:
         app = MDApp.get_running_app()
         assert app is not None
-        workout_to_edit = app.data_handler.edit_workout["workout_to_edit"]
         for item in self.items:
-            if item.exercise == exercise:
+            exercise_copy = item.exercise.copy()
+            if exercise_copy == exercise:
                 self.ids.list_container.remove_widget(item)
                 self.items.remove(item)
                 break
+        workout_contents = app.data_handler.edit_workout["workout_contents"]
+        workout_contents.remove(exercise)
+        for i, d in enumerate(workout_contents, start=0):
+            d["ExerciseID"] = i
+        app.data_handler.edit_workout["workout_contents"] = workout_contents
+        workout_to_edit = app.data_handler.edit_workout["workout_to_edit"]
         if workout_to_edit is not None:
             app.db_handler.delete_exercise_from_workout(workout_to_edit, exercise)
+        self.init_ui_values(
+            workout=workout_to_edit,
+            exercises=workout_contents
+        )
         app.message_handler.show_message(message="Removed Exercise", type="Success")

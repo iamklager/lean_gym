@@ -837,6 +837,36 @@
             "Reverse": {}
         }
     },
+    "Jefferson Curl": {
+      "Units": {
+          "Intensity": "kg",
+          "Volume": "Reps"
+      },
+      "Specifications": {
+          "": {
+            "Flat": {
+              "Barbell": ["2 Hands"],
+              "Dumbbell": ["2 Hands"]
+            },
+            "Incline": {
+              "Machine": ["2 Hands", "1 Hand"]
+            }
+          }
+      }
+    },
+    "QL Extension": {
+      "Units": {
+          "Intensity": "kg",
+          "Volume": "Reps"
+      },
+      "Specifications": {
+          "": {
+            "Incline": {
+              "Machine": []
+            }
+          }
+      }
+    },
 
     "Treadmill": {
         "Units": {

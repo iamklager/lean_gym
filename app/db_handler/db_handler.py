@@ -4,7 +4,8 @@ import json
 import os
 
 from ..settings.constants import (
-    DEFAULT_THEME_STYLE, DEFAULT_THEME_PALETTE_PRIMARY, DEFAULT_PAUSE_TIME, DEFAULT_PAUSE_VIBRATION, DEFAULT_PAUSE_SOUND
+    DEFAULT_THEME_STYLE, DEFAULT_THEME_PALETTE_PRIMARY, DEFAULT_PAUSE_TIME, DEFAULT_PAUSE_VIBRATION,
+    DEFAULT_PAUSE_SOUND
 )
 
 class DBHandler():
@@ -239,6 +240,10 @@ class DBHandler():
             cursor = conn.cursor()
             cursor.execute(
                 "DELETE FROM workouts WHERE Workout = ?",
+                (workout,)
+            )
+            cursor.execute(
+                "DELETE FROM workout_contents WHERE Workout = ?",
                 (workout,)
             )
 
