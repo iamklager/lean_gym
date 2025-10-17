@@ -93,6 +93,8 @@ fullscreen = 0
 # (str) Adaptive icon of the application (used if Android API level is 26+ at runtime)
 #icon.adaptive_foreground.filename = %(source.dir)s/data/icon_fg.png
 #icon.adaptive_background.filename = %(source.dir)s/data/icon_bg.png
+icon.adaptive_foreground.filename =  %(source.dir)s/app/settings/icons/app_icon_fg_512x512.png
+icon.adaptive_background.filename =  %(source.dir)s/app/settings/icons/app_icon_bg_512x512.png
 
 # (list) Permissions
 # (See https://python-for-android.readthedocs.io/en/latest/buildoptions/#build-options-1 for all the supported syntaxes and properties)

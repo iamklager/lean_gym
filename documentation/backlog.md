@@ -22,3 +22,4 @@ Content
 - Add language setting (only if there comes a day where anybody really uses this app).
 - Change exercise selection to follow the tree-structure in the json-file (I.e., first you select the exercise, then specification 1, then specification 2, and so on.).
 - Enable editing of tracked content.
+- Add custom loading screen.
