@@ -13,7 +13,7 @@ package.domain = org.leangym
 source.dir = .
 
 # (list) Source files to include (let empty to include all the files)
-source.include_exts = py,png,jpg,kv,atlas,db
+source.include_exts = py,png,jpg,kv,atlas,db,wav
 
 # (list) List of inclusions using pattern matching
 #source.include_patterns = assets/*,images/*.png
@@ -23,14 +23,14 @@ source.include_exts = py,png,jpg,kv,atlas,db
 
 # (list) List of directory to exclude (let empty to not exclude anything)
 #source.exclude_dirs = tests, bin, venv
-source.exclude_dirs = .venv, bin, .github, documentation, database_prep
+source.exclude_dirs = .venv, bin, .github, documentation, .ropeproject, __pycache__, database_prep, private
 
 # (list) List of exclusions using pattern matching
 # Do not prefix with './'
 #source.exclude_patterns = license,images/*/*.jpg
 
 # (str) Application versioning (method 1)
-version = 0.1
+version = 0.2
 
 # (str) Application versioning (method 2)
 # version.regex = __version__ = ['"](.*)['"]
@@ -38,7 +38,7 @@ version = 0.1
 
 # (list) Application requirements
 # comma separated e.g. requirements = sqlite3,kivy
-requirements = python3,kivy,https://github.com/kivymd/KivyMD/archive/master.zip,materialyoucolor,plyer,asynckivy,asyncgui,android
+requirements = python3,kivy,https://github.com/kivymd/KivyMD/archive/master.zip,materialyoucolor,plyer,asynckivy,asyncgui,android,pyjnius,kivy_garden.graph
 
 # (str) Custom source folders for requirements
 # Sets custom source for any requirements with recipes
@@ -93,11 +93,13 @@ fullscreen = 0
 # (str) Adaptive icon of the application (used if Android API level is 26+ at runtime)
 #icon.adaptive_foreground.filename = %(source.dir)s/data/icon_fg.png
 #icon.adaptive_background.filename = %(source.dir)s/data/icon_bg.png
+icon.adaptive_foreground.filename =  %(source.dir)s/app/settings/icons/app_icon_fg_512x512.png
+icon.adaptive_background.filename =  %(source.dir)s/app/settings/icons/app_icon_bg_512x512.png
 
 # (list) Permissions
 # (See https://python-for-android.readthedocs.io/en/latest/buildoptions/#build-options-1 for all the supported syntaxes and properties)
 #android.permissions = android.permission.INTERNET, (name=android.permission.WRITE_EXTERNAL_STORAGE;maxSdkVersion=18)
-android.permissions = READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE
+android.permissions = READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE, VIBRATE, MANAGE_EXTERNAL_STORAGE
 
 # (list) features (adds uses-feature -tags to manifest)
 #android.features = android.hardware.usb.host
@@ -106,7 +108,7 @@ android.permissions = READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE
 #android.api = 31
 
 # (int) Minimum API your APK / AAB will support.
-android.minapi = 25
+android.minapi = 30
 
 # (int) Android SDK version to use
 #android.sdk = 20

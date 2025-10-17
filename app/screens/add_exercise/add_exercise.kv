@@ -1,0 +1,31 @@
+<ScrAddExercise>:
+    MDStackLayout:
+        id: layout
+        padding: ["16dp", "16dp", "16dp", "0dp"]
+        spacing: "8dp"
+        orientation: "tb-lr"
+
+        MDTextField:
+            id: exercise_search_text
+            mode: "outlined"
+            hint_text: "Search..."
+            on_text: root.filter_choices(self.text)
+            MDTextFieldLeadingIcon:
+                icon: "magnify"
+
+        MDRecycleView:
+            id: exercise_list
+            viewclass: "ExerciseToAddListItem"
+            bar_width: 0
+            size_hint_y: None
+            height: min(root.ids.list_container.height, root.ids.layout.height - root.ids.exercise_search_text.height - dp(16) - dp(8))
+            do_scroll_x: False
+
+            MDRecycleGridLayout:
+                id: list_container
+                spacing: "2dp"
+                default_size: None, dp(88)
+                default_size_hint: 1, None
+                size_hint_y: None
+                height: self.minimum_height
+                cols: 1

@@ -1,0 +1,892 @@
+{
+    "Bench Press": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "": {
+                "Flat": {
+                    "Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Smith": ["2 Hands"]
+                },
+                "Incline": {
+                    "Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Smith": ["2 Hands"]
+                },
+                "Decline": {
+                    "Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Smith": ["2 Hands"]
+                }
+            }
+        }
+    },
+    "Push-Up": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "": {
+                "Flat": {
+                    "": ["2 Hands", "1 Hand"]
+                },
+                "Incline": {
+                    "": ["2 Hands", "1 Hand"]
+                },
+                "Decline": {
+                    "": ["2 Hands", "1 Hand"]
+                }
+            }
+        }
+    },
+    "Chest Fly": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Seated": {
+                "Flat": {
+                    "Cable": ["2 Hands", "1 Hand"],
+                    "Machine": ["2 Hands", "1 Hand"]
+                },
+                "Incline": {
+                    "Cable": ["2 Hands", "1 Hand"],
+                    "Machine": ["2 Hands", "1 Hand"]
+                },
+                "Decline": {
+                    "Cable": ["2 Hands", "1 Hand"],
+                    "Machine": ["2 Hands", "1 Hand"]
+                }
+            },
+            "Lying": {
+                "": {
+                    "Cable": ["2 Hands", "1 Hand"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Machine": ["2 Hands", "1 Hand"]
+                }
+            },
+            "Standing": {
+                "": {
+                    "Cable": ["2 Hands", "1 Hand"],
+                    "Machine": ["2 Hands", "1 Hand"]
+                }
+            }
+        }
+    },
+    "Chest Press": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Seated": {
+                "Flat": {
+                    "Cable": ["2 Hands", "1 Hand"],
+                    "Machine": ["2 Hands", "1 Hand"]
+                },
+                "Incline": {
+                    "Cable": ["2 Hands", "1 Hand"],
+                    "Machine": ["2 Hands", "1 Hand"]
+                },
+                "Decline": {
+                    "Cable": ["2 Hands", "1 Hand"],
+                    "Machine": ["2 Hands", "1 Hand"]
+                }
+            }
+        }
+    },
+    "Dip": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {}
+    },
+    "Triceps Extension": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Lying": {
+                "Flat": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Cable": ["2 Hands", "1 Hand"]
+                },
+                "Incline": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Cable": ["2 Hands", "1 Hand"]
+                },
+                "Decline": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Cable": ["2 Hands", "1 Hand"]
+                }
+            },
+            "Seated": {
+                "Flat": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Cable": ["2 Hands", "1 Hand"],
+                    "Machine": ["2 Hands", "1 Hand"]
+                },
+                "Incline": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Cable": ["2 Hands", "1 Hand"]
+                }
+            },
+            "Standing": {
+                "": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Cable": ["2 Hands", "1 Hand"]
+                }
+            }
+        }
+    },
+    "Triceps Pushdown": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Seated": {
+                "Flat": {
+                    "Machine": ["2 Hands", "1 Hand"],
+                    "Cable": ["2 Hands", "1 Hand"]
+                }
+            },
+            "Standing": {
+                "": {
+                    "Cable": ["2 Hands", "1 Hand"]
+                }
+            }
+        }
+    },
+    "Upright Row": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Standing": {
+                "": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands"],
+                    "Cable": ["2 Hands"],
+                    "Smith": ["2 Hands"]
+                }
+            },
+            "Seated": {
+                "": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands"],
+                    "Cable": ["2 Hands"],
+                    "Smith": ["2 Hands"]
+                }
+            }
+        }
+    },
+    "Shoulder Press": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Standing": {
+                "": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Cable": ["2 Hands", "1 Hand"],
+                    "Smith": ["2 Hands", "1 Hand"]
+                }
+            },
+            "Seated": {
+                "": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Cable": ["2 Hands", "1 Hand"],
+                    "Smith": ["2 Hands", "1 Hand"],
+                    "Machine": ["2 Hands", "1 Hand"]
+                }
+            }
+        }
+    },
+    "Lateral Raise": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Standing": {
+                "": {
+                    "Dumbbell": ["2 Hands"],
+                    "Cable": ["2 Hands"],
+                    "Machine": ["2 Hands"]
+                }
+            },
+            "Seated": {
+                "": {
+                    "Dumbbell": ["2 Hands"],
+                    "Cable": ["2 Hands"],
+                    "Machine": ["2 Hands"]
+                }
+            }
+        }
+    },
+    "Reverse Fly": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Standing": {
+                "": {
+                    "Cable": ["2 Hands"]
+                }
+            },
+            "Seated": {
+                "": {
+                    "Cable": ["2 Hands"],
+                    "Machine": ["2 Hands"]
+                }
+            },
+            "Lying": {
+                "": {
+                    "Dumbbell": ["2 Hands"]
+                }
+            }
+        }
+    },
+    "Front Raise": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Standing": {
+                "": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Cable": ["2 Hands", "1 Hand"],
+                    "Plate": ["2 Hands"]
+                }
+            },
+            "Seated": {
+                "": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Cable": ["2 Hands", "1 Hand"],
+                    "Plate": ["2 Hands"]
+                }
+            }
+        }
+    },
+
+    "Pull-Up": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Neutral": {
+                "": {
+                    "": ["2 Hands"]
+                }
+            },
+            "Narrow": {
+                "": {
+                    "": ["2 Hands"]
+                }
+            },
+            "Wide": {
+                "": {
+                    "": ["2 Hands"]
+                }
+            },
+            "Underhand": {
+                "": {
+                    "": ["2 Hands", "1 Hand"]
+                }
+            },
+            "Parallel": {
+                "": {
+                    "": ["2 Hands", "1 Hand"]
+                }
+            }
+        }
+    },
+    "Lat Pulldown": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Seated": {
+                "Neutral": {
+                    "Cable": ["2 Hands"],
+                    "Machine": ["2 Hands"]
+                },
+                "Narrow": {
+                    "Cable": ["2 Hands"],
+                    "Machine": ["2 Hands"]
+                },
+                "Wide": {
+                    "Cable": ["2 Hands"],
+                    "Machine": ["2 Hands"]
+                },
+                "Underhand": {
+                    "Cable": ["2 Hands", "1 Hand"],
+                    "Machine": ["2 Hands", "1 Hand"]
+                },
+                "Parallel": {
+                    "Cable": ["2 Hands"],
+                    "Machine": ["2 Hands"]
+                }
+            }
+        }
+    },
+    "Row": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Standing": {
+                "Bent Over": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Landmine": ["2 Hands"],
+                    "Cable": ["2 Hands", "1 Hand"]
+                },
+                "Incline": {
+                    "T-Bar": ["2 Hands"]
+                }
+            },
+            "Seated": {
+                "": {
+                    "Cable": ["2 Hands", "1 Hand"],
+                    "Machine": ["2 Hands", "1 Hand"]
+                }
+            },
+            "Lying": {
+                "Flat": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Landmine": ["2 Hands"],
+                    "Cable": ["2 Hands", "1 Hand"]
+                },
+                "Incline": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Landmine": ["2 Hands"]
+                },
+                "Decline": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Landmine": ["2 Hands"]
+                }
+            }
+        }
+    },
+    "Biceps Curl": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Standing": {
+                "": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Cable": ["2 Hands", "1 Hand"]
+                }
+            },
+            "Seated": {
+                "Flat": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Cable": ["2 Hands", "1 Hand"]
+                },
+                "Incline": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Cable": ["2 Hands", "1 Hand"]
+                },
+                "Preacher": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Machine": ["2 Hands", "1 Hand"]
+                }
+            },
+            "Lying": {
+                "Incline": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands", "1 Hand"],
+                    "Cable": ["2 Hands", "1 Hand"]
+                }
+            }
+        }
+    },
+
+    "Leg Press": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Seated": {
+                "Incline": {
+                    "Machine": ["2 Legs", "1 Leg"]
+                }
+            },
+            "Lying": {
+                "Flat": {
+                    "Machine": ["2 Legs", "1 Leg"]
+                }
+            }
+        }
+    },
+    "Squat": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Bodyweight": {
+                "": {
+                    "": ["2 Legs","1 Leg"]
+                }
+            },
+            "Back": {
+                "": {
+                    "Barbell": ["2 Legs"],
+                    "Dumbbell": ["2 Legs"],
+                    "Smith": ["2 Legs"]
+                }
+            },
+            "Front": {
+                "": {
+                    "Barbell": ["2 Legs"],
+                    "Dumbbell": ["2 Legs"],
+                    "Smith": ["2 Legs"]
+                }
+            },
+            "Split": {
+                "Standard": {
+                    "Barbell": ["1 Leg"],
+                    "Dumbbell": ["1 Leg"],
+                    "Smith": ["1 Leg"]
+                },
+                "Bulgarian": {
+                    "Barbell": ["1 Leg"],
+                    "Dumbbell": ["1 Leg"],
+                    "Smith": ["1 Leg"]
+                }
+            },
+            "Hack": {
+                "": {
+                    "Machine": ["2 Legs"]
+                }
+            },
+            "Sumo": {
+                "": {
+                    "Barbell": ["1 Legs"],
+                    "Dumbbell": ["2 Legs"],
+                    "Landmine": ["2 Legs"],
+                    "Smith": ["2 Legs"]
+                }
+            },
+            "Pistol": {
+                "": {
+                    "Dumbbell": ["1 Leg"],
+                    "Smith": ["1 Leg"]
+                }
+            },
+            "Olympic": {
+                "": {
+                    "Barbell": ["2 Legs"]
+                }
+            }
+        }
+    },
+    "Lunge": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Standard": {
+                "": {
+                    "Barbell": ["1 Leg"],
+                    "Dumbbell": ["1 Leg"]
+                }
+            },
+            "Reverse": {
+                "": {
+                    "Barbell": ["1 Leg"],
+                    "Dumbbell": ["1 Leg"]
+                }
+            },
+            "Walking": {
+                "": {
+                    "Barbell": ["1 Leg"],
+                    "Dumbbell": ["1 Leg"]
+                }
+            }
+        }
+    },
+    "Leg Extension": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Seated": {
+                "": {
+                    "Machine": ["2 Legs", "1 Leg"]
+                }
+            }
+        }
+    },
+    "Leg Curl": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Seated": {
+                "": {
+                    "Machine": ["2 Legs", "1 Leg"]
+                }
+            },
+            "Lying": {
+                "": {
+                    "Machine": ["2 Legs", "1 Leg"]
+                }
+            },
+            "Standing": {
+                "": {
+                    "Machine": ["1 Leg"]
+                }
+            }
+        }
+    },
+    "Hip Thrust": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "": {
+                "": {
+                    "Barbell": ["2 Legs", "1 Leg"],
+                    "Dumbbell": ["2 Legs", "1 Leg"],
+                    "Smith": ["2 Legs", "1 Leg"],
+                    "Machine": ["2 Legs", "1 Leg"]
+                }
+            }
+        }
+    },
+    "Glute Kickback": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "": {
+                "": {
+                    "Cable": ["1 Leg"],
+                    "Machine": ["1 Leg"]
+                }
+            }
+        }
+    },
+    "Deadlift": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Clean": {
+                "": {
+                    "Barbell": ["2 Legs"],
+                    "Dumbbell": ["2 Legs"],
+                    "Smith": ["2 Legs"]
+                }
+            },
+            "Sumo": {
+                "": {
+                    "Barbell": ["2 Legs"],
+                    "Dumbbell": ["2 Legs"],
+                    "Smith": ["2 Legs"]
+                }
+            },
+            "Romanian": {
+                "": {
+                    "Barbell": ["2 Legs"],
+                    "Dumbbell": ["2 Legs"],
+                    "Smith": ["2 Legs"]
+                }
+            },
+            "Stiff Legged": {
+                "": {
+                    "Barbell": ["2 Legs"],
+                    "Dumbbell": ["2 Legs"],
+                    "Smith": ["2 Legs"]
+                }
+            }
+        }
+    },
+    "Good Morning": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "": {
+                "": {
+                    "Barbell": ["2 Legs"],
+                    "Dumbbell": ["2 Legs"]
+                }
+            }
+        }
+    },
+    "Calf Raise": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Standing": {
+                "": {
+                    "Barbell": ["2 Legs", "1 Leg"],
+                    "Dumbbell": ["2 Legs", "1 Leg"],
+                    "Smith": ["2 Legs", "1 Leg"],
+                    "Machine": ["2 Legs", "1 Leg"]
+                }
+            },
+            "Seated": {
+                "": {
+                    "Barbell": ["2 Legs", "1 Leg"],
+                    "Dumbbell": ["2 Legs", "1 Leg"],
+                    "Smith": ["2 Legs", "1 Leg"],
+                    "Machine": ["2 Legs", "1 Leg"]
+                }
+            }
+        }
+    },
+    "Back Extension": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Lying": {
+                "": {
+                    "Machine": [""]
+                }
+            },
+            "Standing": {
+                "Incline": {
+                    "Machine": [""]
+                }
+            },
+            "Seated": {
+                "": {
+                    "Machine": [""]
+                }
+            }
+        }
+    },
+    "Hip Abductor": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Seated": {
+                "": {
+                    "Machine": ["2 Legs"]
+                }
+            }
+        }
+    },
+    "Hip Adductor": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Seated": {
+                "": {
+                    "Machine": ["2 Legs"]
+                }
+            }
+        }
+    },
+
+    "Shrug": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Standing": {
+                "Standard": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Dumbbell": ["2 Hands"],
+                    "Smith": ["2 Hands"],
+                    "Cable": ["2 Hands"]
+                },
+                "Behind The Back": {
+                    "Barbell": ["2 Hands"],
+                    "EZ-Barbell": ["2 Hands"],
+                    "Smith": ["2 Hands"]
+                }
+            }
+        }
+    },
+
+    "Crunch": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Lying": {
+                "Flat": {},
+                "Incline": {
+                    "Machine": [""]
+                },
+                "Decline": {
+                    "Machine": [""]
+                },
+                "Reverse": {}
+            },
+            "Seated": {
+                "": {
+                    "Machine": [""]
+                }
+            },
+            "Kneeling": {
+                "": {
+                    "Cable": [""]
+                }
+            }
+        }
+    },
+    "Russian Twist": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {}
+    },
+    "Leg Raise": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Lying": {},
+            "Hanging": {
+                "": {
+                    "Machine": [""]
+                }
+            }
+        }
+    },
+    "Plank": {
+        "Units": {
+            "Intensity": "kg",
+            "Volume": "Reps"
+        },
+        "Specifications": {
+            "Standard": {},
+            "Reverse": {}
+        }
+    },
+    "Jefferson Curl": {
+      "Units": {
+          "Intensity": "kg",
+          "Volume": "Reps"
+      },
+      "Specifications": {
+          "": {
+            "Flat": {
+              "Barbell": ["2 Hands"],
+              "Dumbbell": ["2 Hands"]
+            },
+            "Incline": {
+              "Machine": ["2 Hands", "1 Hand"]
+            }
+          }
+      }
+    },
+    "QL Extension": {
+      "Units": {
+          "Intensity": "kg",
+          "Volume": "Reps"
+      },
+      "Specifications": {
+          "": {
+            "Incline": {
+              "Machine": []
+            }
+          }
+      }
+    },
+
+    "Treadmill": {
+        "Units": {
+            "Intensity": "km/h",
+            "Volume": "min"
+        },
+        "Specifications": {}
+    },
+    "Exercise Bike": {
+        "Units": {
+            "Intensity": "km/h",
+            "Volume": "min"
+        },
+        "Specifications": {}
+    },
+    "Elliptical Trainer": {
+        "Units": {
+            "Intensity": "km/h",
+            "Volume": "min"
+        },
+        "Specifications": {}
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "Exercise": {
+        "Units": {
+            "Intensity": "",
+            "Volume": ""
+        },
+        "Specifications": {
+            "Spec1 (Mostly positions. E.g., lying, seated)": {
+                "Spec2 (Mostly positions. E.g., angle)": {
+                    "Spec3 (Mostly equipment. E.g., dumbbell, barbell)": ["Spec4 (Mostly extremeties. E.g., 1 Hand, 2 Legs)"]
+                }
+            }
+        }
+    }
+}

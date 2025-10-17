@@ -1,0 +1,38 @@
+<BodyWeightHistoryTable>:
+    orientation: "vertical"
+    padding: "16dp"
+    size_hint: 1, 1
+
+    MDBoxLayout:
+        id: table_header
+        orientation: "horizontal"
+        size_hint_y: None
+        height: "48dp"
+        MDLabel:
+            size_hint_x: 0.34
+            text: "Weight"
+            halign: "center"
+            bold: True
+        MDLabel:
+            size_hint_x: 0.33
+            text: "Date"
+            halign: "center"
+            bold: True
+        MDLabel:
+            size_hint_x: 0.33
+            text: "Time"
+            halign: "center"
+            bold: True
+        
+    MDDivider:
+        orientation: "horizontal"
+
+    MDScrollView:
+        size_hint: 1, 1
+        do_scroll_x: False
+        do_scroll_y: True
+        MDList:
+            id: list_container
+            size_hint_y: None
+            height: self.minimum_height
+            padding: [0, "8dp", 0, "8dp"]

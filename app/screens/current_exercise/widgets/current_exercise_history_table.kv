@@ -1,0 +1,44 @@
+<CurrentExerciseHistoryTable>:
+    orientation: "vertical"
+    padding: "16dp"
+
+    MDBoxLayout:
+        id: table_header
+        orientation: "horizontal"
+        size_hint_y: None
+        height: "48dp"
+        MDLabel:
+            id: intensity_label
+            size_hint_x: 0.20
+            text: ""
+            halign: "center"
+            bold: True
+        MDLabel:
+            id: volume_label
+            size_hint_x: 0.20
+            text: ""
+            halign: "center"
+            bold: True
+        MDLabel:
+            size_hint_x: 0.30
+            text: "Date"
+            halign: "center"
+            bold: True
+        MDLabel:
+            size_hint_x: 0.30
+            text: "Time"
+            halign: "center"
+            bold: True
+
+    MDDivider:
+        orientation: "horizontal"
+
+    MDScrollView:
+        size_hint: 1, 1
+        do_scroll_x: False
+        do_scroll_y: True
+        MDList:
+            id: list_container
+            size_hint_y: None
+            height: self.minimum_height
+            padding: [0, "8dp", 0, "8dp"]

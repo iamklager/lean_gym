@@ -1,0 +1,56 @@
+<CurrentExerciseTabManager>:
+    size_hint_y: 1
+
+    CurrentExerciseTabItem:
+        tab_icon: "table"
+        tab_name: "Current Session"
+    CurrentExerciseTabItem:
+        tab_icon: "history"
+        tab_name: "Last Session"
+    CurrentExerciseTabItem:
+        tab_icon: "chart-line"
+        tab_name: "History"
+
+    MDTabsCarousel:
+        id: tab_contents
+
+        MDBoxLayout:
+            orientation: "vertical"
+            #spacing: "8dp"
+
+            CurrentExerciseHistoryTable:
+                id: table_current
+
+            MDBoxLayout:
+                id: input_field
+                padding: "16dp"
+                spacing: "16dp"
+                orientation: "horizontal"
+                size_hint_y: None
+                height: self.minimum_height
+                MDTextField:
+                    id: input_intensity
+                    mode: "outlined"
+                    multiline: False
+                    MDTextFieldLeadingIcon:
+                        icon: "pencil"
+                    MDTextFieldHintText:
+                        id: input_intensity_hint
+                MDTextField:
+                    id: input_volume
+                    mode: "outlined"
+                    multiline: False
+                    MDTextFieldLeadingIcon:
+                        icon: "pencil"
+                    MDTextFieldHintText:
+                        id: input_volume_hint
+                MDFabButton:
+                    icon: "plus-thick"
+                    style: "standard"
+                    on_release: root.add_current_set()
+
+        CurrentExerciseHistoryTable:
+            id: table_last
+
+        CurrentExerciseHistoryChart:
+            id: history_chart

@@ -1,0 +1,50 @@
+<PauseTime>:
+    orientation: "horizontal"
+    size_hint_y: None
+    height: "36dp"
+
+    MDLabel:
+        id: label_pause_time
+        pos_hint: {"center_y": .5}
+        size_hint_x: None
+        width: "120dp"
+        text: "Pause Time:"
+        halign: "left"
+
+    MDFloatLayout:
+        size_hint_x: None
+        width: root.width - root.ids.label_pause_time.width
+        MDBoxLayout:
+            orientation: "horizontal"
+            pos_hint: {"center_x": .5, "center_y": .5}
+            size_hint_x: None
+            width: root.ids.time_minutes.width + root.ids.time_separator.width + root.ids.time_seconds.width
+            MDTextField:
+                id: time_minutes
+                pos_hint: {"center_y": .5}
+                size_hint_x: None
+                width: "56dp"
+                mode: "outlined"
+                text: root.minutes
+                halign: "center"
+                text_validate: True
+                multiline: False
+                on_focus: if not self.focus: root.changed_pause_time(minutes=self.text, seconds=root.ids.time_seconds.text)
+            MDLabel:
+                id: time_separator
+                pos_hint: {"center_y": .5}
+                size_hint_x: None
+                width: "12dp"
+                text: ':'
+                halign: "center"
+            MDTextField:
+                id: time_seconds
+                pos_hint: {"center_y": .5}
+                size_hint_x: None
+                width: "56dp"
+                mode: "outlined"
+                text: root.seconds
+                halign: "center"
+                text_validate: True
+                multiline: False
+                on_focus: if not self.focus: root.changed_pause_time(minutes=root.ids.time_minutes.text, seconds=self.text)

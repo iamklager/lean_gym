@@ -1,0 +1,57 @@
+<ScrSettings>:
+    MDScrollView:
+        bar_width: 0
+
+        MDStackLayout:
+            id: layout
+            padding: "16dp"
+            spacing: "16dp"
+            size_hint_y: None
+            height: self.minimum_height
+
+            MDDivider:
+
+            PauseTime:
+                id: pause_time
+                setting: "PauseTime"
+                pos_hint: {"center_x": .5}
+
+            MDDivider:
+
+            PauseVibration:
+                id: pause_vibration
+                setting: "PauseVibration"
+
+            MDDivider:
+
+            RadioScrollDialogButton:
+                id: pause_sound
+                setting: "PauseSound"
+                label_text: "Pause Sound"
+                dialog_title: "Pause Sound"
+
+            MDDivider:
+
+            DarkMode:
+                id: dark_mode
+                setting: "ThemeStyle"
+
+            MDDivider:
+
+            RadioScrollDialogButton:
+                id: primary_palette
+                setting: "ThemePalettePrimary"
+                label_text: "Color Palette"
+                dialog_title: "Color Palette"
+
+            MDDivider:
+
+            ExportData:
+                id: export_data
+
+            MDDivider:
+
+            ImportData:
+                id: import_data
+
+            MDDivider:

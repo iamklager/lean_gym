@@ -1,0 +1,19 @@
+<ImportData>:
+    orientation: "horizontal"
+    size_hint_y: None
+    height: "36dp"
+    MDLabel:
+        id: label_import
+        pos_hint: {"center_y": .5}
+        size_hint_x: None
+        width: "120dp"
+        text: "Import data:"
+        halign: "left"
+    MDFloatLayout:
+        size_hint_x: None
+        width: root.width - root.ids.label_import.width
+        MDFabButton:
+            pos_hint: {"center_x": .5, "center_y": .5}
+            icon: "database-import"
+            style: "small"
+            on_release: root.import_user_data()
